@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "language": "vi",
+  "labels": [
+    {
+      "id": "positive",
+      "name_vi": "Tích cực",
+      "description": "Hài lòng, vui vẻ, khen ngợi."
+    },
+    {
+      "id": "neutral",
+      "name_vi": "Trung tính",
+      "description": "Câu hỏi thông tin, không bộc lộ cảm xúc."
+    },
+    {
+      "id": "negative",
+      "name_vi": "Tiêu cực",
+      "description": "Bực bội, phàn nàn, thất vọng."
+    },
+    {
+      "id": "mixed",
+      "name_vi": "Pha trộn",
+      "description": "Vừa khen vừa chê trong cùng lượt nói."
+    },
+    {
+      "id": "uncertain",
+      "name_vi": "Không rõ",
+      "description": "Không đủ dữ kiện để xác định."
+    }
+  ]
+}

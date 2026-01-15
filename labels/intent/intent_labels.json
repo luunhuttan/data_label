@@ -1,0 +1,222 @@
+{
+  "version": "1.0",
+  "language": "vi",
+  "labels": [
+    {
+      "id": "greeting",
+      "group": "general",
+      "name_vi": "Chào hỏi",
+      "description": "Lời chào mở đầu hoặc kết thúc cuộc trò chuyện."
+    },
+    {
+      "id": "thank_you",
+      "group": "general",
+      "name_vi": "Cảm ơn",
+      "description": "Khách bày tỏ cảm ơn, ghi nhận."
+    },
+    {
+      "id": "chitchat",
+      "group": "general",
+      "name_vi": "Trò chuyện xã giao",
+      "description": "Nói chuyện xã giao, không liên quan dịch vụ."
+    },
+    {
+      "id": "info_menu",
+      "group": "info",
+      "name_vi": "Hỏi món",
+      "description": "Hỏi về món ăn/đồ uống/khẩu vị."
+    },
+    {
+      "id": "info_price",
+      "group": "info",
+      "name_vi": "Hỏi giá",
+      "description": "Hỏi giá bán của món/dịch vụ."
+    },
+    {
+      "id": "promo_voucher",
+      "group": "info",
+      "name_vi": "Hỏi khuyến mãi/voucher",
+      "description": "Hỏi chương trình khuyến mãi, mã giảm giá, ưu đãi."
+    },
+    {
+      "id": "delivery_fee_time",
+      "group": "info",
+      "name_vi": "Hỏi phí/thời gian giao",
+      "description": "Hỏi phí ship hoặc thời gian giao dự kiến."
+    },
+    {
+      "id": "info_store",
+      "group": "info",
+      "name_vi": "Hỏi cửa hàng",
+      "description": "Giờ mở cửa, khu vực phục vụ, thông tin cơ bản."
+    },
+    {
+      "id": "store_locator",
+      "group": "info",
+      "name_vi": "Tìm cửa hàng",
+      "description": "Tìm cửa hàng gần nhất hoặc hướng dẫn đường đi."
+    },
+    {
+      "id": "info_policy",
+      "group": "info",
+      "name_vi": "Hỏi chính sách",
+      "description": "Chính sách đổi trả, hoàn tiền, giao hàng."
+    },
+    {
+      "id": "info_service",
+      "group": "info",
+      "name_vi": "Hỏi dịch vụ",
+      "description": "Giao hàng, đặt bàn, đặt tiệc, hỗ trợ khác."
+    },
+    {
+      "id": "order_create",
+      "group": "order",
+      "name_vi": "Tạo đơn",
+      "description": "Đặt hàng mới hoặc xác nhận đặt hàng."
+    },
+    {
+      "id": "order_change_items",
+      "group": "order",
+      "name_vi": "Đổi món/số lượng",
+      "description": "Thay món hoặc số lượng trong đơn."
+    },
+    {
+      "id": "order_change_address",
+      "group": "order",
+      "name_vi": "Đổi địa chỉ giao",
+      "description": "Thay đổi địa chỉ giao hàng."
+    },
+    {
+      "id": "order_change_time",
+      "group": "order",
+      "name_vi": "Đổi thời gian giao",
+      "description": "Thay đổi thời gian giao hàng."
+    },
+    {
+      "id": "order_cancel",
+      "group": "order",
+      "name_vi": "Hủy đơn",
+      "description": "Yêu cầu hủy đơn hàng."
+    },
+    {
+      "id": "delivery_tracking",
+      "group": "order",
+      "name_vi": "Theo dõi giao hàng",
+      "description": "Hỏi trạng thái giao hàng/đơn đang xử lý."
+    },
+    {
+      "id": "delivery_delay_complaint",
+      "group": "complaint",
+      "name_vi": "Phàn nàn giao trễ",
+      "description": "Phàn nàn việc giao chậm so với dự kiến."
+    },
+    {
+      "id": "payment_method",
+      "group": "payment",
+      "name_vi": "Phương thức thanh toán",
+      "description": "Hỏi cách thanh toán, thẻ, ví."
+    },
+    {
+      "id": "payment_issue",
+      "group": "payment",
+      "name_vi": "Lỗi thanh toán",
+      "description": "Thanh toán thất bại, trừ tiền sai."
+    },
+    {
+      "id": "refund_request",
+      "group": "payment",
+      "name_vi": "Yêu cầu hoàn tiền",
+      "description": "Đề nghị hoàn tiền do lỗi dịch vụ hoặc giao dịch."
+    },
+    {
+      "id": "invoice_request",
+      "group": "payment",
+      "name_vi": "Yêu cầu hóa đơn",
+      "description": "Xuất hóa đơn, VAT, chứng từ."
+    },
+    {
+      "id": "invoice_lookup",
+      "group": "payment",
+      "name_vi": "Tra cứu hóa đơn",
+      "description": "Hỏi trạng thái hoặc thông tin hóa đơn đã xuất."
+    },
+    {
+      "id": "complaint_food_quality",
+      "group": "complaint",
+      "name_vi": "Khiếu nại chất lượng món",
+      "description": "Món dở, nguội, sai khẩu vị."
+    },
+    {
+      "id": "complaint_service",
+      "group": "complaint",
+      "name_vi": "Khiếu nại dịch vụ",
+      "description": "Thái độ phục vụ, CSKH, hỗ trợ."
+    },
+    {
+      "id": "complaint_wrong_item",
+      "group": "complaint",
+      "name_vi": "Giao sai/thiếu món",
+      "description": "Thiếu món, nhầm món, sai đơn."
+    },
+    {
+      "id": "account_login",
+      "group": "account",
+      "name_vi": "Đăng nhập",
+      "description": "Không vào được, quên mật khẩu."
+    },
+    {
+      "id": "account_register",
+      "group": "account",
+      "name_vi": "Đăng ký",
+      "description": "Tạo tài khoản mới."
+    },
+    {
+      "id": "account_update",
+      "group": "account",
+      "name_vi": "Cập nhật tài khoản",
+      "description": "Đổi thông tin, số điện thoại, địa chỉ."
+    },
+    {
+      "id": "account_delete",
+      "group": "account",
+      "name_vi": "Xóa tài khoản",
+      "description": "Yêu cầu xóa hoặc hủy tài khoản."
+    },
+    {
+      "id": "loyalty_points",
+      "group": "account",
+      "name_vi": "Điểm thưởng/hạng",
+      "description": "Hỏi điểm thưởng, hạng thành viên, quyền lợi."
+    },
+    {
+      "id": "app_bug",
+      "group": "account",
+      "name_vi": "Lỗi ứng dụng",
+      "description": "Lỗi app/website, không thao tác được."
+    },
+    {
+      "id": "suggestion_menu",
+      "group": "suggestion",
+      "name_vi": "Góp ý món",
+      "description": "Đề xuất món mới, cải tiến món."
+    },
+    {
+      "id": "suggestion_service",
+      "group": "suggestion",
+      "name_vi": "Góp ý dịch vụ",
+      "description": "Đề xuất cải tiến quy trình/dịch vụ."
+    },
+    {
+      "id": "human_handoff",
+      "group": "escalation",
+      "name_vi": "Chuyển người thật",
+      "description": "Yêu cầu gặp nhân viên/hỗ trợ thủ công."
+    },
+    {
+      "id": "other",
+      "group": "other",
+      "name_vi": "Khác",
+      "description": "Không khớp nhãn nào ở trên."
+    }
+  ]
+}
