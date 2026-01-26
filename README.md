@@ -1,6 +1,3 @@
-# data_label
-
-Dự án gán nhãn dữ liệu cho chatbot đặt món ăn.
 
 ## Danh sách Labels
 
@@ -38,9 +35,3 @@ data_label/
 │   └── *.json
 └── data_sales/
 ```
-
-## Ghi chú
-
-- **Version**: 2.0
-- **Ngôn ngữ**: Tiếng Việt
-- **Tổng số labels**: 7 (3 emotion + 4 intent)
