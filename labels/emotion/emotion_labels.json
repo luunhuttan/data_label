@@ -3,82 +3,22 @@
   "language": "vi",
   "labels": [
     {
-      "id": "satisfied",
-      "sentiment": "positive",
-      "name_vi": "Hài lòng",
-      "description": "Hài lòng về dịch vụ hoặc kết quả."
+      "id": "positive",
+      "name_vi": "Tích cực",
+      "description": "Hài lòng, vui vẻ, biết ơn, hào hứng, khen ngợi.",
+      "examples": ["Cảm ơn bạn nhiều!", "Món này ngon quá!", "Giao hàng nhanh lắm"]
     },
     {
-      "id": "happy",
-      "sentiment": "positive",
-      "name_vi": "Vui vẻ",
-      "description": "Tâm trạng vui, tích cực."
+      "id": "negative",
+      "name_vi": "Tiêu cực",
+      "description": "Tức giận, bực bội, thất vọng, phàn nàn, lo lắng.",
+      "examples": ["Sao giao trễ vậy?", "Món này dở quá", "Tôi rất thất vọng"]
     },
     {
-      "id": "grateful",
-      "sentiment": "positive",
-      "name_vi": "Biết ơn",
-      "description": "Cảm ơn, trân trọng hỗ trợ."
-    },
-    {
-      "id": "excited",
-      "sentiment": "positive",
-      "name_vi": "Hào hứng",
-      "description": "Mong đợi, phấn khích."
-    },
-    {
-      "id": "angry",
-      "sentiment": "negative",
-      "name_vi": "Tức giận",
-      "description": "Bực bội mạnh, lời lẽ gay gắt."
-    },
-    {
-      "id": "frustrated",
-      "sentiment": "negative",
-      "name_vi": "Bực bội",
-      "description": "Không hài lòng vì lỗi/sự cố lặp lại."
-    },
-    {
-      "id": "disappointed",
-      "sentiment": "negative",
-      "name_vi": "Thất vọng",
-      "description": "Kỳ vọng không được đáp ứng."
-    },
-    {
-      "id": "sad",
-      "sentiment": "negative",
-      "name_vi": "Buồn",
-      "description": "Buồn bã, chán nản."
-    },
-    {
-      "id": "anxious",
-      "sentiment": "negative",
-      "name_vi": "Lo lắng",
-      "description": "Lo sợ về kết quả, thời gian, đơn hàng."
-    },
-    {
-      "id": "confused",
-      "sentiment": "neutral",
-      "name_vi": "Bối rối",
-      "description": "Không hiểu quy trình/thông tin."
-    },
-    {
-      "id": "curious",
-      "sentiment": "neutral",
-      "name_vi": "Tò mò",
-      "description": "Hỏi để tìm hiểu thêm."
-    },
-    {
-      "id": "impatient",
-      "sentiment": "negative",
-      "name_vi": "Nôn nóng",
-      "description": "Thúc giục, muốn xử lý nhanh."
-    },
-    {
-      "id": "polite",
-      "sentiment": "neutral",
-      "name_vi": "Lịch sự",
-      "description": "Giọng điệu lịch sự, không cảm xúc mạnh."
+      "id": "neutral",
+      "name_vi": "Trung tính",
+      "description": "Hỏi thông tin, không bộc lộ cảm xúc rõ ràng.",
+      "examples": ["Giá món này bao nhiêu?", "Mấy giờ đóng cửa?", "Cho tôi 2 phần cơm"]
     }
   ]
 }

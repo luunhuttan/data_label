@@ -1,60 +1,46 @@
 # data_label
 
-## Danh sách label hiện có
+Dự án gán nhãn dữ liệu cho chatbot đặt món ăn.
 
-| Label (VI) | Label (EN) | Loại |
-| --- | --- | --- |
-| Chào hỏi | greeting | Intent |
-| Cảm ơn | thank_you | Intent |
-| Trò chuyện xã giao | chitchat | Intent |
-| Hỏi món | info_menu | Intent |
-| Hỏi giá | info_price | Intent |
-| Hỏi khuyến mãi/voucher | promo_voucher | Intent |
-| Hỏi phí/thời gian giao | delivery_fee_time | Intent |
-| Hỏi cửa hàng | info_store | Intent |
-| Tìm cửa hàng | store_locator | Intent |
-| Hỏi chính sách | info_policy | Intent |
-| Hỏi dịch vụ | info_service | Intent |
-| Tạo đơn | order_create | Intent |
-| Đổi món/số lượng | order_change_items | Intent |
-| Đổi địa chỉ giao | order_change_address | Intent |
-| Đổi thời gian giao | order_change_time | Intent |
-| Hủy đơn | order_cancel | Intent |
-| Theo dõi giao hàng | delivery_tracking | Intent |
-| Phàn nàn giao trễ | delivery_delay_complaint | Intent |
-| Phương thức thanh toán | payment_method | Intent |
-| Lỗi thanh toán | payment_issue | Intent |
-| Yêu cầu hoàn tiền | refund_request | Intent |
-| Yêu cầu hóa đơn | invoice_request | Intent |
-| Tra cứu hóa đơn | invoice_lookup | Intent |
-| Khiếu nại chất lượng món | complaint_food_quality | Intent |
-| Khiếu nại dịch vụ | complaint_service | Intent |
-| Giao sai/thiếu món | complaint_wrong_item | Intent |
-| Đăng nhập | account_login | Intent |
-| Đăng ký | account_register | Intent |
-| Cập nhật tài khoản | account_update | Intent |
-| Xóa tài khoản | account_delete | Intent |
-| Điểm thưởng/hạng | loyalty_points | Intent |
-| Lỗi ứng dụng | app_bug | Intent |
-| Góp ý món | suggestion_menu | Intent |
-| Góp ý dịch vụ | suggestion_service | Intent |
-| Chuyển người thật | human_handoff | Intent |
-| Khác | other | Intent |
-| Tích cực | positive | Sentiment |
-| Trung tính | neutral | Sentiment |
-| Tiêu cực | negative | Sentiment |
-| Pha trộn | mixed | Sentiment |
-| Không rõ | uncertain | Sentiment |
-| Hài lòng | satisfied | Emotion |
-| Vui vẻ | happy | Emotion |
-| Biết ơn | grateful | Emotion |
-| Hào hứng | excited | Emotion |
-| Tức giận | angry | Emotion |
-| Bực bội | frustrated | Emotion |
-| Thất vọng | disappointed | Emotion |
-| Buồn | sad | Emotion |
-| Lo lắng | anxious | Emotion |
-| Bối rối | confused | Emotion |
-| Tò mò | curious | Emotion |
-| Nôn nóng | impatient | Emotion |
-| Lịch sự | polite | Emotion |
+## Danh sách Labels
+
+### Emotion Labels (3 loại)
+
+| ID | Tên | Mô tả | Ví dụ |
+| --- | --- | --- | --- |
+| `positive` | Tích cực | Hài lòng, vui vẻ, biết ơn, hào hứng, khen ngợi | "Cảm ơn bạn nhiều!", "Món này ngon quá!" |
+| `negative` | Tiêu cực | Tức giận, bực bội, thất vọng, phàn nàn, lo lắng | "Sao giao trễ vậy?", "Tôi rất thất vọng" |
+| `neutral` | Trung tính | Hỏi thông tin, không bộc lộ cảm xúc rõ ràng | "Giá món này bao nhiêu?", "Cho tôi 2 phần cơm" |
+
+### Intent Labels (4 loại)
+
+| ID | Tên | Mô tả | Ví dụ |
+| --- | --- | --- | --- |
+| `general` | Giao tiếp chung | Chào hỏi, cảm ơn, tạm biệt, trò chuyện xã giao | "Xin chào", "Cảm ơn bạn", "Tạm biệt nhé" |
+| `inquiry` | Hỏi thông tin | Hỏi về món ăn, giá cả, cửa hàng, tài khoản, chính sách | "Món này bao nhiêu?", "Mấy giờ đóng cửa?" |
+| `order` | Đặt hàng & Thanh toán | Tạo/sửa/hủy đơn, theo dõi giao hàng, thanh toán, hóa đơn | "Cho tôi 2 phần cơm", "Đơn của tôi tới đâu rồi?" |
+| `complaint` | Khiếu nại & Phản hồi | Phàn nàn, góp ý, yêu cầu hỗ trợ, các vấn đề khác | "Món này nguội quá", "Cho tôi gặp quản lý" |
+
+## Cấu trúc thư mục
+
+```
+data_label/
+├── labels/
+│   ├── emotion/
+│   │   └── emotion_labels.json
+│   └── intent/
+│       └── intent_labels.json
+├── kaggle/
+│   ├── train_data.csv
+│   ├── val_data.csv
+│   └── test_data.csv
+├── example/
+│   └── *.json
+└── data_sales/
+```
+
+## Ghi chú
+
+- **Version**: 2.0
+- **Ngôn ngữ**: Tiếng Việt
+- **Tổng số labels**: 7 (3 emotion + 4 intent)
