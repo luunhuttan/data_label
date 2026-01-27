@@ -1,0 +1,81 @@
+{
+  "version": "2.0",
+  "language": "vi",
+  "description": "Labels cho chatbot chăm sóc khách hàng nhà hàng - Phân theo Intent và Emotion",
+  
+  "intent": [
+    {
+      "id": "thong_tin_mon_an",
+      "name": "Thông tin món ăn",
+      "description": "Hỏi về món ăn: giá, thành phần, hương vị, khẩu phần"
+    },
+    {
+      "id": "thong_tin_quan",
+      "name": "Thông tin quán",
+      "description": "Hỏi về quán: địa chỉ, giờ mở cửa, chỗ ngồi"
+    },
+    {
+      "id": "thong_tin_dich_vu",
+      "name": "Thông tin dịch vụ",
+      "description": "Hỏi về dịch vụ: giao hàng, set up tiệc, phục vụ"
+    },
+    {
+      "id": "thong_tin_phuong_thuc_thanh_toan",
+      "name": "Thông tin thanh toán",
+      "description": "Hỏi về phương thức thanh toán: Momo, Apple Pay, tiền mặt"
+    },
+    {
+      "id": "dat_mon_an",
+      "name": "Đặt món ăn",
+      "description": "Đặt món, gọi món, mua mang về"
+    },
+    {
+      "id": "dat_ban",
+      "name": "Đặt bàn",
+      "description": "Đặt bàn, đặt chỗ trước"
+    },
+    {
+      "id": "yeu_cau_mon_an",
+      "name": "Yêu cầu món ăn",
+      "description": "Tùy chỉnh món: bớt cay, không hành, thêm rau"
+    },
+    {
+      "id": "phan_hoi_tich_cuc",
+      "name": "Phản hồi tích cực",
+      "description": "Khen ngợi món ăn, dịch vụ"
+    },
+    {
+      "id": "phan_hoi_tieu_cuc",
+      "name": "Phản hồi tiêu cực",
+      "description": "Chê, góp ý, khiếu nại"
+    },
+    {
+      "id": "chao_hoi_chung",
+      "name": "Chào hỏi chung",
+      "description": "Chào, cảm ơn, tạm biệt"
+    },
+    {
+      "id": "khac",
+      "name": "Khác",
+      "description": "Không thuộc nhóm trên"
+    }
+  ],
+
+  "emotion": [
+    {
+      "id": "tich_cuc",
+      "name": "Tích cực",
+      "description": "Vui vẻ, hài lòng, phấn khởi, thích thú"
+    },
+    {
+      "id": "tieu_cuc",
+      "name": "Tiêu cực",
+      "description": "Bực bội, khó chịu, giận dữ, thất vọng"
+    },
+    {
+      "id": "trung_lap",
+      "name": "Trung lập",
+      "description": "Không thể hiện cảm xúc rõ ràng, bình thường"
+    }
+  ]
+}
